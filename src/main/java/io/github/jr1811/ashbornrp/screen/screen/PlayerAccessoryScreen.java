@@ -90,6 +90,7 @@ public class PlayerAccessoryScreen extends HandledScreen<PlayerAccessoryScreenHa
                             Text.translatable("screen.ashbornrp.player_accessory.drop_all"), InventoryAccessoryScreenButton.Variant.RUNE_1,
                             button -> {
                                 for (AccessoryListWidget.Entry accessoryEntry : this.accessoryListWidget.getEntries()) {
+                                    if (accessoryEntry.getData().getLinkedStack() == null) continue;
                                     new AccessoryDropPacket(playerNetworkId, accessoryEntry.getAccessory().ordinal()).sendPacket();
                                 }
                             }
