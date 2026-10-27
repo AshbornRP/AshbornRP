@@ -244,5 +244,11 @@
     "sounds": [
       "ashbornrp:wheel_chair_rolling"
     ]
+  },
+  "rirkash_stein": {
+    "subtitle": "sound.ashbornrp.rirkash_stein",
+    "sounds": [
+      "ashbornrp:rirkash_stein"
+    ]
   }
 }

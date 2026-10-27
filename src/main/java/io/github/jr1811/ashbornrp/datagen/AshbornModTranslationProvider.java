@@ -64,6 +64,7 @@ public class AshbornModTranslationProvider extends FabricLanguageProvider {
         soundTranslation(builder, "Squished Plush", AshbornModSounds.PLUSH_DEFAULT);
         soundTranslation(builder, "Squished Taurion", AshbornModSounds.PLUSH_TAURION_1, AshbornModSounds.PLUSH_TAURION_2, AshbornModSounds.PLUSH_TAURION_3);
         soundTranslation(builder, "Wheelchair rolled", AshbornModSounds.WHEEL_CHAIR_ROLLING);
+        soundTranslation(builder, "GIB MIR STEIN GIB MIR WUNDERBAREN STEIN !!!!!", AshbornModSounds.RIRKASH_STEIN);
 
         builder.add("info.ashbornrp.animation.current", "Now Playing: [%s]");
         builder.add("info.ashbornrp.dye_table.invalid_item", "Invalid Item interaction");

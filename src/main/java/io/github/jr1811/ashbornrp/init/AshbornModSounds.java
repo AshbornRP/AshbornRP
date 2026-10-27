@@ -1,7 +1,6 @@
 package io.github.jr1811.ashbornrp.init;
 
 import io.github.jr1811.ashbornrp.AshbornMod;
-import net.minecraft.client.sound.Sound;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.SoundEvent;
@@ -71,6 +70,7 @@ public interface AshbornModSounds {
 
     SoundEvent WHEEL_CHAIR_ROLLING = register("wheel_chair_rolling");
 
+    SoundEvent RIRKASH_STEIN = register("rirkash_stein");
 
     static SoundEvent register(String id) {
         SoundEvent sound = SoundEvent.of(new Identifier(AshbornMod.MOD_ID, id));
